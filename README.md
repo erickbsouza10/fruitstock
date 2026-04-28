@@ -1,58 +1,96 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🍎 Estoque Frutas
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Sistema web de gestão de estoque para frutarias, mercados e pequenos comércios, desenvolvido com Laravel e PostgreSQL. O projeto permite controlar produtos, quantidades, promoções, autenticação de usuários e painel administrativo moderno integrado com API própria.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📌 Descrição
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+O Estoque Frutas foi criado para facilitar o gerenciamento diário de frutas e produtos perecíveis, oferecendo controle rápido de estoque, cadastro de itens, edição de preços e visualização de produtos com baixo estoque.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Ideal para:
 
-## Learning Laravel
+- Frutarias
+- Hortifrútis
+- Mercados locais
+- Distribuidoras
+- Pequenos comércios
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🚀 Funcionalidades
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+✅ Login com autenticação via token  
+✅ Dashboard administrativo  
+✅ Cadastro de frutas  
+✅ Edição de produtos  
+✅ Exclusão de produtos  
+✅ Controle de estoque  
+✅ Produtos ativos/inativos  
+✅ Promoções  
+✅ Alertas de estoque baixo  
+✅ API REST Laravel
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 🛠 Tecnologias Utilizadas
+
+- Laravel 13
+- PHP 8.4
+- PostgreSQL
+- HTML5
+- CSS3
+- JavaScript
+- Laravel Sanctum
+
+---
+
+## 📂 Estrutura
 
 ```bash
-composer require laravel/boost --dev
+app/
+ ├── Models
+ ├── Services
+ ├── Http/Controllers
 
-php artisan boost:install
-```
+resources/views/
+ ├── login.blade.php
+ ├── dashboard.blade.php
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+ 🔐 Autenticação
 
-## Contributing
+O sistema utiliza Laravel Sanctum com token Bearer.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Authorization: Bearer TOKEN
 
-## Code of Conduct
+⚙️ Instalação
+git clone URL_DO_REPOSITORIO
+cd estoque-frutas
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+🗄 Banco de Dados
 
-## Security Vulnerabilities
+Configurar no .env
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+DB_CONNECTION=pgsql
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_DATABASE=estoque_frutas
+DB_USERNAME=postgres
+DB_PASSWORD=sua_senha
 
-## License
+📈 Futuras Melhorias
+Upload de imagens
+Relatórios PDF
+Gráficos
+Controle financeiro
+Multiusuário
+Backup automático
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+👨‍💻 Autor
+
+Desenvolvido por Erick Souza.
